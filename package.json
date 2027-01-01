@@ -1,0 +1,17 @@
+{
+    "name": "one-second-every-day-bot",
+    "version": "1.0.0",
+    "description": "A daily Telegram reminder to make a one-second video.",
+    "main": "bot.js",
+    "scripts": {
+        "start": "node bot.js"
+    },
+    "engines": {
+        "node": ">=20"
+    },
+    "dependencies": {
+        "dotenv": "^16.4.7",
+        "node-cron": "^4.2.1",
+        "node-telegram-bot-api": "^0.66.0"
+    }
+}
